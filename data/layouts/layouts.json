@@ -9333,6 +9333,16 @@
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/FeneketlenTo/border.bin",
       "blockdata_filepath": "data/layouts/FeneketlenTo/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOCSKAI_HOME",
+      "name": "BocskaiHome_Layout",
+      "width": 15,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/BocskaiHome/border.bin",
+      "blockdata_filepath": "data/layouts/BocskaiHome/map.bin"
     }
   ]
 }

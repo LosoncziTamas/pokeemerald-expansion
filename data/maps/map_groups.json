@@ -1164,6 +1164,8 @@
   ],
   "gMapGroup_Custom": [
     "FeneketlenTo",
-    "BocskaiHome"
+    "BocskaiHome",
+    "BocskaiHallway",
+    "BocskaiLobby"
   ]
 }

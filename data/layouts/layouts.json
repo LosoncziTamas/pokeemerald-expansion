@@ -9343,6 +9343,26 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/BocskaiHome/border.bin",
       "blockdata_filepath": "data/layouts/BocskaiHome/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOCSKAI_HALLWAY",
+      "name": "BocskaiHallway_Layout",
+      "width": 11,
+      "height": 7,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Shop",
+      "border_filepath": "data/layouts/BocskaiHallway/border.bin",
+      "blockdata_filepath": "data/layouts/BocskaiHallway/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOCSKAI_LOBBY",
+      "name": "BocskaiLobby_Layout",
+      "width": 15,
+      "height": 7,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Shop",
+      "border_filepath": "data/layouts/BocskaiLobby/border.bin",
+      "blockdata_filepath": "data/layouts/BocskaiLobby/map.bin"
     }
   ]
 }

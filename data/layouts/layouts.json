@@ -9363,6 +9363,16 @@
       "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/BocskaiLobby/border.bin",
       "blockdata_filepath": "data/layouts/BocskaiLobby/map.bin"
+    },
+    {
+      "id": "LAYOUT_BOCSKAI_UT",
+      "name": "BocskaiUt_Layout",
+      "width": 60,
+      "height": 34,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Rustboro",
+      "border_filepath": "data/layouts/BocskaiUt/border.bin",
+      "blockdata_filepath": "data/layouts/BocskaiUt/map.bin"
     }
   ]
 }

@@ -1749,3 +1749,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/BocskaiHallway/scripts.inc"
 
 	.include "data/maps/BocskaiLobby/scripts.inc"
+
+	.include "data/maps/BocskaiUt/scripts.inc"

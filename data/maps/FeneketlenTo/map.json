@@ -12,18 +12,15 @@
   "allow_running": true,
   "show_map_name": true,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "connections": null,
-  "object_events": [],
-  "warp_events": [
+  "connections": [
     {
-      "warp_id": "FENEKETLEN_TO",
-      "x": 5,
-      "y": 18,
-      "elevation": 0,
-      "dest_map": "MAP_FENEKETLEN_TO",
-      "dest_warp_id": "0"
+      "map": "MAP_BOCSKAI_UT",
+      "offset": -12,
+      "direction": "down"
     }
   ],
+  "object_events": [],
+  "warp_events": [],
   "coord_events": [],
   "bg_events": []
 }

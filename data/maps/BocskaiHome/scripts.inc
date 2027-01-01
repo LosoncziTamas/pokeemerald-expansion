@@ -56,10 +56,20 @@ BocskaiHome_Text_XiaoHanbaoGone:
 BocskaiHome_EventScript_Xiao::
 	lock
 	faceplayer
+	goto_if_set FLAG_HIDE_HALLWAY_HANBAO, BocskaiHome_EventScript_XiaoThanks
 	msgbox BocskaiHome_Text_Xiao, MSGBOX_DEFAULT
 	release
 	end
 
 BocskaiHome_Text_Xiao:
-	.string "Please hurry,\n"
+	.string "XIAO: Please hurry,\n"
 	.string "he can't have gone far!$"
+
+BocskaiHome_EventScript_XiaoThanks::
+	msgbox BocskaiHome_Text_XiaoThanks, MSGBOX_DEFAULT
+	release
+	end
+
+BocskaiHome_Text_XiaoThanks:
+	.string "XIAO: You're the best!\n"
+	.string "Thanks for saving him!$"

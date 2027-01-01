@@ -1,3 +1,4 @@
+#include "constants/heal_locations.h"
 #include "global.h"
 #include "clock.h"
 #include "new_game.h"
@@ -211,6 +212,7 @@ void NewGameInitData(void)
     ResetFanClub();
     ResetLotteryCorner();
     UpdateDailySeed();
+    SetLastHealLocationWarp(HEAL_LOCATION_BOCSKAI_HOME);
     WarpToStartLocation();
     if (IS_FRLG)
         RunScriptImmediately(EventScript_ResetAllMapFlagsFrlg);

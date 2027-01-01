@@ -349,6 +349,14 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_BOCSKAI_HOME",
+      "map": "MAP_BOCSKAI_HOME",
+      "x": 13,
+      "y": 4,
+      "respawn_map": "MAP_BOCSKAI_HOME",
+      "respawn_npc": "0"
     }
   ]
 }

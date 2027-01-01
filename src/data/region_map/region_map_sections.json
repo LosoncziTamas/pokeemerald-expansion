@@ -1626,6 +1626,14 @@
       "y": 4,
       "width": 1,
       "height": 1
+    },
+    {
+      "id": "MAPSEC_FENEKETLEN_TO",
+      "name": "FENEKETLEN-TÓ"
+    },
+    {
+      "id": "MAPSEC_BOCSKAI_UT",
+      "name": "BOCSKAI ÚT"
     }
   ]
 }

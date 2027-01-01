@@ -3,7 +3,7 @@
   "name": "BocskaiUt",
   "layout": "LAYOUT_BOCSKAI_UT",
   "music": "MUS_PETALBURG",
-  "region_map_section": "MAPSEC_RUSTBORO_CITY",
+  "region_map_section": "MAPSEC_BOCSKAI_UT",
   "requires_flash": false,
   "weather": "WEATHER_SUNNY",
   "map_type": "MAP_TYPE_CITY",
